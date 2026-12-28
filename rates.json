@@ -15,6 +15,6 @@
   "source": "navasan",
   "source_time": "2026-12-26T14:40:19+00:00",
   "source_ts": 1798296019,
-  "status": "source_failed",
+  "status": "stale",
   "unit": "toman"
 }
