@@ -9,12 +9,12 @@
   },
   "global_check": "ok",
   "gram18": 24696430.0,
-  "held_count": 0,
+  "held_count": 1,
   "mesghal18": 113808558,
   "ounce_usd": 3636.8,
   "source": "navasan",
   "source_time": "2026-12-26T14:40:19+00:00",
   "source_ts": 1798296019,
-  "status": "stale",
+  "status": "anomaly_held",
   "unit": "toman"
 }
