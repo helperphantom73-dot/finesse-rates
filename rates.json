@@ -1,20 +1,20 @@
 {
-  "abshodeh_mesghal": 109950000.0,
+  "abshodeh_mesghal": 109750000.0,
   "coins": {
-    "bahar": 249000000.0,
-    "emami": 255000000.0,
+    "bahar": 250000000.0,
+    "emami": 257500000.0,
     "gerami": 37000000.0,
-    "nim": 133000000.0,
+    "nim": 133500000.0,
     "rob": 73500000.0
   },
   "global_check": "ok",
-  "gram18": 25382060.0,
+  "gram18": 25335890.0,
   "held_count": 0,
-  "mesghal18": 116968147,
-  "ounce_usd": 3567.92,
+  "mesghal18": 116755382,
+  "ounce_usd": 3555.27,
   "source": "navasan",
-  "source_time": "2026-12-31T04:00:17+00:00",
-  "source_ts": 1798689617,
+  "source_time": "2026-12-31T12:30:19+00:00",
+  "source_ts": 1798720219,
   "status": "ok",
   "unit": "toman"
 }
